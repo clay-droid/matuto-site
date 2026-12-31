@@ -1,0 +1,191 @@
+@import url('../wp-content/themes/indiefest/css/all.css');.aligncenter{}.alignleft{}.alignnone{}.alignright{}.wp-caption{}.wp-caption-text{}.gallery-caption{}.bypostauthor{}.sticky{}.alignleft{float:left;margin:5px
+10px 5px 0}.alignright{float:right;margin:5px
+0 5px 10px}.aligncenter{margin:0
+auto;display:block}.link-pages{clear:both}.alignnone,.alignright,.alignleft,.aligncenter{padding:1px;border:1px
+solid #CCC}#content .post,
+#content
+.page{float:left;clear:both}.wp-caption{background:none repeat scroll 0 0 rgba(255, 255, 255, 0.7);border:1px
+solid #CCC;color:#737373;font-size:11px;line-height:12px;margin-bottom:15px;padding:8px
+6px;text-align:center!important}.wp-caption
+img{border:none;margin:0;padding:1px}.wp-caption
+p{margin:0
+3px;padding:8px;color:#999;font-size:11px;text-align:center;line-height:12px}.postsnavlinks,.navigation{clear:both;margin:0px
+auto;text-align:center}.postsnavlinks span,
+.navigation
+div{float:left;width:50%;min-width:50%}.postsnavlinks .newer,
+.navigation .nav-previous{text-align:left}.postsnavlinks .older,
+.navigation .nav-next{text-align:right}#nivoslider{position:relative;width:889px;height:307px;background:none;top:20px;left:40px;margin-bottom:40px}#nivoslider
+img{position:absolute;top:0px;left:0px;display:none}#nivoslider
+a{border:0;display:block}#nivoslider .nivo-controlNav{display:block;position:relative;top:366px;left:0;margin:0;padding:5px
+50px;z-index:100;text-align:right;height:28px;min-height:28px;max-height:28px;background:transparent}#nivoslider .nivo-controlNav a.nivo-control{display:none;float:none;line-height:28px;width:14px;height:14px;margin:6px
+3px;color:transparent;text-indent: -9999px;overflow:hidden;background:url('../wp-content/themes/indiefest/images/nivo-icon.png') no-repeat;background-position:0px 0px}#nivoslider .nivo-controlNav a.nivo-control:hover,
+#nivoslider .nivo-controlNav a.nivo-control.active{background-position:0px -14px}#nivoslider .nivo-controlNav{display:none}.simple_overlay{display:none;z-index:10000;background-color:#333;min-height:210px;border:1px
+solid #666;-moz-box-shadow:0 0 90px 5px #000;-webkit-box-shadow:0 0 90px #000}.simple_overlay
+.close{background-image:url(../wp-content/plugins/wsi/style/jqueryTools/close.png);position:absolute;right:-15px;top:-15px;cursor:pointer;height:35px;width:35px}.overlay
+.close{background-image:url(../wp-content/plugins/wsi/style/jqueryTools/close.png);position:absolute;right:-31px;top:-33px;cursor:pointer;height:35px;width:35px}.ye-container{position:relative;padding-bottom:56.25%;padding-top:30px;height:0;overflow:hidden}.ye-container iframe,.ye-container object,.ye-container
+embed{position:absolute;top:0;left:0;width:100%;height:100%}.ngg-albumoverview{margin-top:10px;width:100%;clear:both;display:block !important}.ngg-album{height:100%;padding:5px;margin-bottom:5px;border:1px
+solid #fff}html>body .ngg-album{overflow:hidden;padding:5px;margin-bottom:5px;border:1px
+solid #ccc}.ngg-album{overflow:hidden;padding:5px;margin-bottom:5px;border:1px
+solid #ccc}.ngg-albumtitle{text-align:left;font-weight:bold;margin:0px;padding:0px;font-size:1.4em;margin-bottom:10px}.ngg-thumbnail{float:left;margin-right:12px}.ngg-thumbnail
+img{background-color:#FFF;border:1px
+solid #A9A9A9;margin:4px
+0px 4px 5px;padding:4px;position:relative}.ngg-thumbnail img:hover{background-color:#A9A9A9}.ngg-description{text-align:left}.ngg-album-compact{float:left;height:180px;padding-right:6px !important;margin:0px
+!important;text-align:left;width:120px}.ngg-album-compactbox{background:transparent url(../wp-content/plugins/nextgen-gallery/css/albumset.gif) no-repeat scroll 0%;height:86px;margin:0pt 0pt 6px !important;padding:12px
+0pt 0pt 7px !important;width:120px}.ngg-album-compactbox
+.Thumb{border:1px
+solid #000;margin:0px
+!important;padding:0px
+!important;width:91px;height:68px}.ngg-album-compact
+h4{font-size:15px;font-weight:bold;margin-bottom:0px;margin-top:0px;width:110px}.ngg-album-compact
+p{font-size:11px;margin-top:2px}.ngg-galleryoverview{overflow:hidden;margin-top:10px;width:100%;clear:both;display:block !important}.ngg-galleryoverview
+.desc{margin:0px
+10px 10px 0px;padding:5px}.ngg-gallery-thumbnail-box{float:left}.ngg-gallery-thumbnail{float:left;margin-right:5px;text-align:center}.ngg-gallery-thumbnail
+img{background-color:#FFF;border:1px
+solid #A9A9A9;display:block;margin:4px
+0px 4px 5px;padding:4px;position:relative}.ngg-gallery-thumbnail img:hover{background-color:#A9A9A9}.ngg-gallery-thumbnail
+span{font-size:90%;padding-left:5px;display:block}.ngg-clear{clear:both}.ngg-navigation{font-size:0.9em !important;clear:both !important;display:block !important;padding-top:15px;padding-bottom:2px;text-align:center}.ngg-navigation
+span{font-weight:bold;margin:0pt 6px}.ngg-navigation a.page-numbers,
+.ngg-navigation a.next,
+.ngg-navigation a.prev,
+.ngg-navigation span.page-numbers,
+.ngg-navigation span.next,
+.ngg-navigation
+span.prev{border:1px
+solid #DDD;margin-right:3px;padding:3px
+8px;text-decoration:none}.ngg-navigation a.page-numbers:hover,
+.ngg-navigation a.next:hover,
+.ngg-navigation a.prev:hover,
+.ngg-navigation span.page-numbers:hover,
+.ngg-navigation span.next:hover,
+.ngg-navigation span.prev:hover{background-color:#06C;color:#FFF !important;text-decoration:none !important}.ngg-imagebrowser{}.ngg-imagebrowser
+h3{text-align:center}.ngg-imagebrowser
+img{border:1px
+solid #A9A9A9;margin-top:10px;margin-bottom:10px;width:100%;display:block !important;padding:5px}.ngg-imagebrowser-nav{padding:5px;margin-left:10px}.ngg-imagebrowser-nav
+.back{float:left;border:1px
+solid #DDD;margin-right:3px;padding:3px
+7px}.ngg-imagebrowser-nav
+.next{float:right;border:1px
+solid #DDD;margin-right:3px;padding:3px
+7px}.ngg-imagebrowser-nav
+.counter{text-align:center;font-size:0.9em !important}.exif-data{margin-left:auto !important;margin-right:auto !important}.slideshow{margin-left:auto;margin-right:auto;text-align:center;outline:none}.slideshowlink{}.ngg-slideshow{overflow:hidden;position:relative}.ngg-slideshow
+*{vertical-align:middle}.ngg-slideshow-loader{display:table-cell;text-align:center;vertical-align:middle}.ngg-slideshow-loader
+img{background:none !important;border:0
+none !important;margin:auto !important}.ngg-singlepic{background-color:#FFF;display:block;padding:4px}.ngg-left{float:left;margin-right:10px}.ngg-right{float:right;margin-left:10px}.ngg-center{margin-left:auto !important;margin-right:auto !important}.ngg-widget,.ngg-widget-slideshow{overflow:hidden;margin:0pt;padding:5px
+0px 0px 0pt;text-align:left}.ngg-widget
+img{border:2px
+solid #A9A9A9;margin:0pt 2px 2px 0px;padding:1px}.ngg-related-gallery{background:#F9F9F9;border:1px
+solid #E0E0E0;overflow:hidden;margin-bottom:1em;margin-top:1em;padding:5px}.ngg-related-gallery
+img{border:1px
+solid #DDD;float:left;margin:0pt 3px;padding:2px;height:50px;width:50px}.ngg-related-gallery img:hover{border:1px
+solid #000}.ngg-galleryoverview ul li:before{content:'' !important}.ngg-gallery-list{list-style-type:none;padding:0px
+!important;text-indent:0px !important}.ngg-galleryoverview div.pic
+img{width:100%}.ngg-gallery-list
+li{float:left;margin:0
+2px 0px 2px !important;overflow:hidden}.ngg-gallery-list li
+a{border:1px
+solid #CCC;display:block;padding:2px}.ngg-gallery-list li.selected
+a{-moz-background-clip:border;-moz-background-inline-policy:continuous;-moz-background-origin:padding;background:#000 none repeat scroll 0 0}.ngg-gallery-list li
+img{height:40px;width:40px}li.ngg-next,li.ngg-prev{height:40px;width:40px;font-size:3.5em}li.ngg-next a, li.ngg-prev
+a{padding-top:10px;border:none;text-decoration:none}#TB_window{z-index:9999 !important}#shDisplay
+div#shTitle{font:normal 12px/17px 'Lucida Grande', Verdana, sans-serif;color:#fff;text-align:center;margin:0
+auto}#shDisplay
+div#shCount{color:#999;font:normal 10px/12px 'Lucida Grande', Verdana, sans-serif}#shDisplay div#shTitle
+a{text-decoration:none;font:bold 16pt 'Courier New', Courier, fixed;letter-spacing: -2px;margin:0
+10px;width:26px;color:#999}#shDisplay div#shTitle a:hover{color:#fff;border:none}#shDisplay
+div#shNext{float:right}#shDisplay
+div#shPrev{float:left}body{height:100%}#shShutter *, #shDisplay
+*{padding:0;margin:0}div#shShutter,div#shDisplay{top:0;left:0;width:100%;position:absolute}div#shShutter{height:100%;z-index:10000;background-color:#000;opacity:0.8;filter:alpha(opacity=80)}div#shDisplay{display:block;background-color:transparent;z-index:10002}div#shDisplay
+img#shTopImg{margin:0
+auto;border:1px
+solid #555;background:transparent;display:block;max-width:none;max-height:none;float:none;padding:2px;cursor:pointer}div#shDisplay
+div#shWrap{visibility:hidden}div#shWaitBar{font:bold 32px 'Lucida Grande', 'Lucida Sans Unicode', Verdana, sans-serif;height:36px;width:100%;left:0;cursor:default;opacity:0.999;filter:alpha(opacity=100);z-index:10001;margin-top:160px;color:#ae0a0a;text-align:center}#header .icons
+li{background:url(../wp-content/themes/indiefest/foxhound/images/icons-header.png) 0px 0px no-repeat}#header .icons li,
+#header .icons li
+a{width:100px;height:35px}#header .icons li.itunes a,
+#header .icons
+li.itunes{background-position:0px 0px;width:70px}#header .icons li.facebook a,
+#header .icons
+li.facebook{background-position:0px -35px;width:80px}#header .icons li.myspace a,
+#header .icons
+li.myspace{background-position:0px -70px;width:78px}#header .icons li.purevolume a,
+#header .icons
+li.purevolume{background-position:0px -105px;width:101px}#header .icons li.youtube a,
+#header .icons
+li.youtube{background-position:0px -140px;width:62px}#header .icons li.twitter a,
+#header .icons
+li.twitter{background-position:0px -175px;width:98px}#header .icons li.soundcloud a,
+#header .icons
+li.soundcloud{background-position:0px -210px;width:72px}#header .icons li.lastfm a,
+#header .icons
+li.lastfm{background-position:0px -245px;width:57px}#header .icons li.bandsintown a,
+#header .icons
+li.bandsintown{background-position:0px -280px;width:68px}#header .icons li.tumblr a,
+#header .icons
+li.tumblr{background-position:0px -315px;width:73px}#header .icons li.ilike a,
+#header .icons
+li.ilike{background-position:0px -350px;width:43px}#header .icons li.reverbnation a,
+#header .icons
+li.reverbnation{background-position:0px -385px;width:110px}#header .icons li.bandcamp a,
+#header .icons
+li.bandcamp{background-position:0px -420px;width:54px}#header .icons li.amazon a,
+#header .icons
+li.amazon{background-position:0px -455px;width:65px}#header .icons li.foxhound a,
+#header .icons
+li.foxhound{background-position:0px -490px;width:0;height:0;display:none !important}#footer .icons
+li{background:url(../wp-content/themes/indiefest/foxhound/images/icons-header.png) 0px 0px}#footer .icons li,
+#footer .icons li
+a{width:100px;height:35px}#footer .icons li.itunes a,
+#footer .icons
+li.itunes{background-position:0px 0px;width:70px}#footer .icons li.facebook a,
+#footer .icons
+li.facebook{background-position:0px -35px;width:80px}#footer .icons li.myspace a,
+#footer .icons
+li.myspace{background-position:0px -70px;width:78px}#footer .icons li.purevolume a,
+#footer .icons
+li.purevolume{background-position:0px -105px;width:101px}#footer .icons li.youtube a,
+#footer .icons
+li.youtube{background-position:0px -140px;width:62px}#footer .icons li.twitter a,
+#footer .icons
+li.twitter{background-position:0px -175px;width:98px}#footer .icons li.soundcloud a,
+#footer .icons
+li.soundcloud{background-position:0px -210px;width:72px}#footer .icons li.lastfm a,
+#footer .icons
+li.lastfm{background-position:0px -245px;width:57px}#footer .icons li.bandsintown a,
+#footer .icons
+li.bandsintown{background-position:0px -280px;width:68px}#footer .icons li.tumblr a,
+#footer .icons
+li.tumblr{background-position:0px -315px;width:73px}#footer .icons li.ilike a,
+#footer .icons
+li.ilike{background-position:0px -350px;width:43px}#footer .icons li.reverbnation a,
+#footer .icons
+li.reverbnation{background-position:0px -385px;width:110px}#footer .icons li.bandcamp a,
+#footer .icons
+li.bandcamp{background-position:0px -420px;width:54px}#footer .icons li.amazon a,
+#footer .icons
+li.amazon{background-position:0px -455px;width:65px}#footer .icons li.foxhound a,
+#footer .icons
+li.foxhound{background-position:0px -490px}#nav{background:url(../wp-content/themes/indiefest/images/mdma-nav-bg-gold.png) no-repeat}#nav>li{text-shadow:1px 1px 1px rgba(255,255,255,0.8);background:url(../wp-content/themes/indiefest/images/bullet.png) no-repeat 9px 28px}#nav>li>a:hover{color:#2f2f2f}#nav>li>a:active{color:#1a1a1a}#nav ul li:hover
+ul{display:block;border-top:1px solid #eadfb8}#nav
+ul{background:url(../wp-content/themes/indiefest/images/bg-drop-gold.jpg) repeat-y;border-top:1px solid #eadfb8}.sub-menu{border-top:1px solid #eadfb8}#nav ul
+ul{border-top:1px solid #eadfb8}#nav ul
+li{background:url(../wp-content/themes/indiefest/images/divider-gold.gif) repeat-x 0 100%}.news-block .btn-view
+a{background:url(../wp-content/themes/indiefest/images/btn-view-gold.png) no-repeat}.sub-menu li
+a{color:#541c0c}.sub-menu li a:hover{color:#EBEBD3;text-shadow:1px 1px 1px #000}.twitter-block{background:url("../wp-content/themes/indiefest/images/bg-twitter-box-orange.jpg") no-repeat scroll 0 0 transparent;color:#FFF;text-shadow: -1px -1px 0 rgba(0, 0, 0, 0.25)}#main h1, #main h2, #main h3, #main h4, #main h5, #main h6, #main h1 a, #main h2 a, #main h3 a, #main h4 a, #main h5 a, #main h6 a, .comments-list .date, .comments-list
+a{color:#541C0C}#main h1 a:hover, #main h2 a:hover, #main h3 a:hover, #main h4 a:hover, #main h5 a:hover, #main h6 a:hover, .comments-list a:hover{color:#9C7B2E}#main h1 a:active, #main h2 a:active, #main h3 a:active, #main h4 a:active, #main h5 a:active, #main h6 a:active, .comments-list a:active{color:#cf6520}#content p
+a{color:#e07e3d;border-bottom:1px dotted #e07e3d}#content p a:hover{color:#f49252;border-bottom:1px dotted #f49252}#content p a:active{color:#c97136;border-bottom:1px dotted #c97136}#content p a:visited{color:#df8b53;border-bottom:1px dotted #df8b53}.news-block .visual
+img{border:3px
+solid #e67124}#respond .text input:focus, #respond .comment-form-comment textarea:focus{border:3px
+solid #e67124}body{background:#90bec0;background-image:url(../wp-content/themes/indiefest/images/bg-a-2.png),url(../wp-content/themes/indiefest/images/bg-b-1.jpg), url(../wp-content/themes/indiefest/images/bg-b-3.jpg);background-position:49.4% 61px, center bottom, center top;background-repeat:no-repeat,repeat-x,repeat}#footer{position:relative;z-index:2;margin-top:-123px;text-align:center;color:#fff;background:url(../wp-content/themes/indiefest/images/bg-footer.png) repeat-x;height:195px;font-size:12px}#footer .develop
+a{color:#161616}#footer .develop a:hover{color:#444}.nivoSlider{position:relative}.nivoSlider
+img{position:absolute;top:0px;left:0px}.nivoSlider a.nivo-imageLink{position:absolute;top:0px;left:0px;width:100%;height:100%;border:0;padding:0;margin:0;z-index:6;display:none}.nivo-slice{display:block;position:absolute;z-index:5;height:100%}.nivo-box{display:block;position:absolute;z-index:5}.nivo-caption{position:absolute;left:0px;bottom:0px;background:#000;color:#fff;opacity:0.8;width:100%;z-index:8}.nivo-caption
+p{padding:5px;margin:0}.nivo-caption
+a{display:inline !important}.nivo-html-caption{display:none}.nivo-directionNav
+a{position:absolute;top:45%;z-index:9;cursor:pointer}.nivo-prevNav{left:0px}.nivo-nextNav{right:0px}.nivo-controlNav
+a{position:relative;z-index:9;cursor:pointer}.nivo-controlNav
+a.active{font-weight:bold}
+/* static-site additions: HTML5 player in place of the old Flash one */
+.mplayer{overflow:hidden;margin:6px 0 12px}
+.mplayer audio{width:100%;max-width:340px;height:36px;display:block}
+.mplayer ol{margin:6px 0 0;padding:0 0 0 24px;line-height:20px;list-style:decimal}
+.mplayer li{list-style:decimal;background:none;padding:0}
+.mplayer li.on a{font-weight:bold}
